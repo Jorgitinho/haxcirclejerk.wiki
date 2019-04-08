@@ -1,0 +1,1 @@
+Para adicionar novas falas, utilize o Notepad++ e converta o arquivo para UTF-8 (sem BOM) nas opções (Formatar).
